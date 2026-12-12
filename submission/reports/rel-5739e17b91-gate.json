@@ -1,0 +1,12 @@
+{
+  "release_id": "rel-5739e17b91",
+  "baseline_run": "baseline-7826508c",
+  "candidate_run": "candidate-9e52e7c8",
+  "decision": "INCONCLUSIVE",
+  "policy_version": "gate-v1",
+  "checks": [],
+  "reasons": [
+    "baseline: judge_coverage=0.55 < min_judge_coverage=0.9",
+    "candidate: judge_coverage=0.55 < min_judge_coverage=0.9"
+  ]
+}
