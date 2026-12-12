@@ -1,0 +1,6 @@
+$ python src/run.py eval --label production
+# started 2026-12-12T16:40:46Z
+v3-hotfix.yaml [sha256:cc5b09b9facebe0a] dataset ds-110c720ef6
+  n=20 (chấm 20, coverage 100.0%) | score 0.0% [cat 0.0%, pri 0.0%, esc 0.0%] | json_valid 0.0% | tool_err 0.0% | p95 1041 ms | cost/item $0.000093
+  report: C:\Users\Do Duan\Documents\Vinuni_AI20k_k5\Day 26\K5-Track2-DAY26-DoDucDuan-2A202603590-LLMOps-AgentOps-Release-Observability\submission\reports\eval-v3-hotfix-cc5b09b9.json
+exit code: 0
