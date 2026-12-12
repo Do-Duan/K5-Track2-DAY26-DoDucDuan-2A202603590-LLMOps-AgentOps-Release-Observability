@@ -9,7 +9,7 @@ Lần chạy đầu với `gemini-3.5-flash` bị `429 RESOURCE_EXHAUSTED` (free
 | Example | Trace id | Kiểm tra trên Langfuse |
 |---|---|---|
 | 1 — tool call | `a2c4650dd98269966a847398f93b2502` | session `demo-session`; span `call_llm` → `say_hello` (TOOL) → `call_llm` |
-| 2 — named trace | `ff69eff3f2ef35d9f6cf60d346cfc43f` | name `hello-agent-request`, tags `google-adk`, `cookbook`, metadata `example = named-trace` |
+| 2 — named trace | `ff69eff3f2ef35d9f6cf60d346cfc43f` (lần chạy 2); ảnh `cp1-trace-named.png` chụp trace `9e128e948362ef876774e0276889ce85` của lần chạy 1 (Example 1–3 đã xong trước khi gặp 429) | name `hello-agent-request`, tags `google-adk`, `cookbook`, metadata `example = named-trace` |
 | 3 — pipeline | `abaa39cda47ca9a3d84cfe61db6841d7` | name `research-pipeline`; span `agent_run [researcher]`, `agent_run [writer]`, có usage token |
 | 4 — score | `eb906c02f64beac343c77394a64fc798` | span `adk-request`; score `user-feedback` = 1 NUMERIC, "The answer was helpful." |
 
